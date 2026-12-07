@@ -216,6 +216,7 @@ require("lazy").setup({
         notify = false
     },
     performance = {
+        rtp = {reset = false},
         cache = {
             enabled = true
         }
